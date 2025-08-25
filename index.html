@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Erkek Kediler Rehberi - Kedi İsimleri Merkezi</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        :root {
+            --brand: #0ea5e9;
+            --brand-light: #7dd3fc;
+            --brand-dark: #0369a1;
+        }
+        .decor {
+            background: linear-gradient(135deg, rgba(14,165,233,0.12), rgba(14,165,233,0.04));
+        }
+        .accent {
+            color: var(--brand);
+        }
+        .article-img {
+            border-radius: 12px;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+            transition: transform 0.3s ease;
+        }
+        .article-img:hover {
+            transform: scale(1.02);
+        }
+        .nav-link {
+            position: relative;
+            padding: 0.5rem 0;
+            transition: color 0.3s;
+        }
+        .nav-link::after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            width: 0;
+            height: 2px;
+            background-color: var(--brand);
+            transition: width 0.3s ease;
+        }
+        .nav-link:hover::after {
+            width: 100%;
+        }
+        .progress-bar {
+            position: fixed;
+            top: 0;
+            left: 0;
+            height: 4px;
+            background: var(--brand);
+            width: 0%;
+            z-index: 1000;
+            transition: width 0.2s ease;
+        }
+        .back-to-top {
+            position: fixed;
+            bottom: 2rem;
+            right: 2rem;
+            width: 50px;
+            height: 50px;
+            border-radius: 50%;
+            background: var(--brand);
+            color: white;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            cursor: pointer;
+            box-shadow: 0 2px 10px rgba(0, 0, 0, 0.2);
+            opacity: 0;
+            transition: opacity 0.3s ease;
+            z-index: 999;
+        }
+        .back-to-top.visible {
+            opacity: 1;
+        }
+        .cat-fact {
+            background: linear-gradient(to right, rgba(14,165,233,0.1), rgba(14,165,233,0.05));
+            border-left: 4px solid var(--brand);
+            padding: 1rem 1.5rem;
+            margin: 1.5rem 0;
+            border-radius: 0 8px 8px 0;
+        }
+        .highlight {
+            background: linear-gradient(120deg, rgba(14,165,233,0.2) 0%, rgba(14,165,233,0) 100%);
+            padding: 0.1rem 0.3rem;
+            border-radius: 4px;
+        }
+    </style>
+</head>
+<body class="bg-slate-50">
+    <div class="progress-bar" id="progressBar"></div>
+    <div class="back-to-top" id="backToTop">
+        <i class="fas fa-arrow-up"></i>
+    </div>
+
+    <!-- Hero -->
+    <section class="decor py-16">
+        <div class="mx-auto max-w-4xl px-6 text-center">
+            <h1 class="text-4xl md:text-5xl font-extrabold leading-tight text-slate-800">Neden Erkek Kediler Bu Çağda En İyi Tercih</h1>
+            <p class="mt-4 text-slate-600 text-lg">Erkek kediler ailelere ve bireylere sundukları bağ, enerji ve denge ile modern hayatın en iyi dostlarıdır</p>
+            <div class="mt-8 flex flex-col sm:flex-row justify-center gap-4">
+                <a href="#icerik" class="rounded-full bg-[color:var(--brand)] px-6 py-3 text-white font-medium hover:bg-[color:var(--brand-dark)] transition-colors shadow-md">
+                    İçeriğe Git <i class="fas fa-arrow-down ml-2"></i>
+                </a>
+                <a href="https://kediisimlerimerkezi.tr/" target="_blank" rel="noopener" class="rounded-full border border-slate-200 px-6 py-3 text-sm bg-white hover:bg-slate-50 transition-colors">
+                    Kedi İsimlerini Keşfedin <i class="fas fa-external-link-alt ml-2"></i>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Navigation -->
+    <nav class="sticky top-0 bg-white shadow-sm z-50">
+        <div class="max-w-4xl mx-auto px-6">
+            <div class="flex overflow-x-auto py-4 gap-6 hide-scrollbar">
+                <a href="#bag" class="nav-link whitespace-nowrap text-sm font-medium text-slate-700 hover:text-[color:var(--brand)]">Bağ Kurma</a>
+                <a href="#arkadaslik" class="nav-link whitespace-nowrap text-sm font-medium text-slate-700 hover:text-[color:var(--brand)]">Arkadaşlık</a>
+                <a href="#kisilik" class="nav-link whitespace-nowrap text-sm font-medium text-slate-700 hover:text-[color:var(--brand)]">Kişilik</a>
+                <a href="#faydalar" class="nav-link whitespace-nowrap text-sm font-medium text-slate-700 hover:text-[color:var(--brand)]">Faydalar</a>
+                <a href="#koruma" class="nav-link whitespace-nowrap text-sm font-medium text-slate-700 hover:text-[color:var(--brand)]">Koruma</a>
+                <a href="#son" class="nav-link whitespace-nowrap text-sm font-medium text-slate-700 hover:text-[color:var(--brand)]">Son Düşünceler</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Main content -->
+    <main id="icerik" class="mx-auto max-w-4xl px-6 py-12">
+        <article class="prose prose-slate mx-auto prose-lg">
+            <div class="flex justify-center mb-10">
+                <img src="https://images.unsplash.com/photo-1533738363-b7f9aef128ce?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=870&q=80" alt="Erkek Kedi" class="article-img w-full max-w-2xl">
+            </div>
+
+            <h2 id="bag"><i class="fas fa-heart text-[color:var(--brand)] mr-3"></i> Kurduğumuz Bağ</h2>
+            <p>Bir erkek kediyi eve getirdiğimizde her gün güçlenen bir bağ kurarız. Erkek kedilerin ilgiyi sevdiklerini ve sahiplerine nasıl sevgi gösterdiklerini gördüm. Çoğu zaman bizi bir odadan diğerine takip ederler ve eve döndüğümüzde kapının yanında beklerler. Bu durum kendimizi değerli hissetmemizi sağlar ve modern çağda pek çok insanın yaşadığı yalnızlığı ortadan kaldırır.</p>
+            
+            <div class="cat-fact">
+                <p class="text-sm m-0"><i class="fas fa-lightbulb text-[color:var(--brand)] mr-2"></i> <strong>Kedi Bilgisi:</strong> Erkek kediler, özellikle kısırlaştırılmış olanlar, dişi kedilere göre daha sosyal ve insanlara daha düşkün olma eğilimindedir.</p>
+            </div>
+
+            <h2 id="arkadaslik"><i class="fas fa-users text-[color:var(--brand)] mr-3"></i> Kolay Arkadaşlık</h2>
+            <p>Erkek kediler oyuncu ve sakin tavırları ile tanınır. Onların dişi kedilere göre daha sosyal olduklarını fark ettim. İnsanlarla vakit geçirmeyi severler ve genelde çocuklara hatta diğer evcil hayvanlara kolayca uyum sağlarlar. Yorucu bir günün ardından yüzümüzde gülümseme oluşturan dostlara ihtiyaç duyarız. Erkek kedi tam olarak bunu yapar çünkü hem enerjik hem de yumuşak huyludur.</p>
+
+            <h2 id="kisilik"><i class="fas fa-star text-[color:var(--brand)] mr-3"></i> Bu Çağa Uyan Kişilik</h2>
+            <p>Dünyamız teknoloji ve hızla dolu. Çoğu zaman yorulur ve stres yaşarız. Erkek kedilerin kişiliği günlük rutinimizi dengeleyen bir özelliğe sahiptir. Huzur istediğimizde sakin olur, eğlenmek istediğimizde oyun oynar. Ruh halimize ve programımıza uyum sağlar. Bu çok önemlidir çünkü çoğumuzun her gün aynı miktarda boş vakti yoktur.</p>
+
+            <div class="flex justify-center my-10">
+                <img src="https://images.unsplash.com/photo-1514888286974-6c03e2ca1dba?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=870&q=80" alt="Kedi ve İnsan Bağı" class="article-img w-full max-w-2xl">
+            </div>
+
+            <h2 id="faydalar"><i class="fas fa-heartbeat text-[color:var(--brand)] mr-3"></i> Sağlık ve Duygusal Faydalar</h2>
+            <p>Ben inanıyorum ki erkek kediler sağlık için de fayda sağlar. Araştırmalar evcil hayvanların stresi azalttığını ve tansiyonu düşürdüğünü göstermektedir. Erkek kedimizin yanında oturup onun mırlama sesini duyduğumuzda huzur hissederiz. Zihnimiz yavaşlar ve anı yaşamaya başlarız. Bu doğal bir terapi gibidir ve bu hızlı çağda çok değerlidir.</p>
+
+            <h2 id="koruma"><i class="fas fa-shield-alt text-[color:var(--brand)] mr-3"></i> Güçlü Koruma Duygusu</h2>
+            <p>Birçok kişi erkek kedilerin koruyucu olduğunu söyler. Ben onların evlerini nasıl gözetlediklerini ve garip bir ses duyduklarında kapıya ya da pencerye nasıl yöneldiklerini gördüm. Bu davranış kendimizi güvende hissetmemizi sağlar. Bir kedi küçük olsa bile sadakati çok güçlüdür. Hem sevgi hem de güven isteyen aileler için erkek kedi akıllıca bir seçimdir.</p>
+
+            <div class="bg-slate-100 p-6 rounded-xl my-8">
+                <h3 class="mt-0 text-[color:var(--brand)]">Erkek Kedi Sahiplenmeyi Düşünüyorsanız</h3>
+                <p>Erkek bir kedi sahiplenmeden önce dikkat etmeniz gereken birkaç nokta:</p>
+                <ul>
+                    <li>Kedinin <span class="highlight">kısırlaştırılmış</span> olması davranışsal sorunları azaltır</li>
+                    <li>Yaşam alanınızın kedi için uygun olup olmadığını kontrol edin</li>
+                    <li>Zaman ayıramayacağınız yoğunlukta iseniz, iki kedi sahiplenmek iyi bir fikir olabilir</li>
+                    <li>Kedinin sağlık kontrollerini düzenli yaptırmaya hazır olun</li>
+                </ul>
+            </div>
+
+            <h2 id="evler"><i class="fas fa-home text-[color:var(--brand)] mr-3"></i> Modern Evlerde Uyum</h2>
+            <p>Artık daha çok apartmanlarda ve küçük evlerde yaşıyoruz. Erkek kediler bu yaşam alanlarına kolayca uyum sağlar. Köpekler gibi geniş bahçelere ihtiyaç duymazlar ve ev içinde oyuncaklarla veya tırmalama tahtaları ile mutlu olurlar. Bu nedenle şehirde yaşayan bizler için en iyi tercihtirler. Bakımları kolaydır ve pahalı ihtiyaçları yoktur.</p>
+
+            <h2 id="sosyal"><i class="fas fa-comments text-[color:var(--brand)] mr-3"></i> Sosyal Bağlantı</h2>
+            <p>Erkek kediler insanlarla aramızda bağ kurmamıza da yardımcı olur. Aile veya arkadaşlarımız ziyarete geldiğinde kedi ile oynar ve keyif alır. Sosyal medyada çoğumuz kedilerimizin fotoğrafını veya videosunu paylaşırız. Erkek kediler genellikle sevimli ve komik hareketleri ile yıldız olurlar. Bu sayede başka hayvan severlerle sohbet eder ve yeni ilişkiler kurarız.</p>
+
+            <h2 id="buyume"><i class="fas fa-seedling text-[color:var(--brand)] mr-3"></i> Büyümenin Sevinci</h2>
+            <p>Erkek kedileri tercih etmemin bir başka nedeni onların büyüme şeklidir. Yaşlandıklarında bile oyuncu kalırlar. Böylece yıllar boyunca eğlenceli oyunlarını ve şakalarını görebiliriz. Merakları asla kaybolmaz. Her gün bizi şaşırtan yeni alışkanlıklar veya evin içinde yeni favori köşeler keşfederler. Bu sürekli keşif hayatımıza sevinç katar.</p>
+
+            <div class="flex justify-center my-10">
+                <img src="https://images.unsplash.com/photo-1543852786-1cf6624b9987?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=870&q=80" alt="Oyun Oynayan Kedi" class="article-img w-full max-w-2xl">
+            </div>
+
+            <h2 id="degerler"><i class="fas fa-hands-helping text-[color:var(--brand)] mr-3"></i> Bize Sabır ve İlgi Öğretir</h2>
+            <p>Bir erkek kediye sahip olmak bize değerler de öğretir. Kum kabını temizlerken sabrı öğreniriz. Onu zamanında beslerken ilgiyi öğreniriz. Sessizce birlikte otururken sevgiyi öğreniriz. Bu dersler bizi daha iyi insanlar yapar. Dünyanın çoğu zaman hızlı ve soğuk olduğu bir çağda nezaketi hatırlamamız gerekir. Erkek kediler konuşmadan bize bu dersi verir.</p>
+
+            <h2 id="simdi"><i class="fas fa-clock text-[color:var(--brand)] mr-3"></i> Neden Şimdi Doğru Zaman</h2>
+            <p>Bu çağ farklıdır. Daha çok evde vakit geçiriyoruz. Uzaktan çalışıyoruz. Ekranlara çok fazla zaman ayırıyoruz. Böyle bir ortamda erkek kedi denge sağlar. Hareket etmemiz gerektiğinde bizi aktif tutar, dinlenmemiz gerektiğinde bizi rahatlatır. Birkaç saat yalnız kalabilecek kadar bağımsızdır ama bizi sevdiğini gösterecek kadar da sevecendir.</p>
+
+            <h2 id="son"><i class="fas fa-quote-left text-[color:var(--brand)] mr-3"></i> Son Düşünceler</h2>
+            <p>Erkek kedime baktığımda sadece bir evcil hayvan görmüyorum. Günlük yaşamda bir yol arkadaşı görüyorum. Onunla kahkaha, neşe ve huzuru paylaşıyoruz. Sessiz yollarla birbirimize destek oluyoruz. Bizim gibi hızlı ve bazen yalnız bir çağda yaşayan insanlar için erkek kedi sahip olabileceğimiz en iyi dosttur. Sevgi, koruma ve mutluluk sunar fakat karşılığında çok az şey ister. Bu nedenle erkek kedilerin bugün bizim için en iyi tercih olduğuna inanıyorum.</p>
+
+            <div class="mt-8 p-6 rounded-xl bg-white border border-slate-200 text-center shadow-sm">
+                <p class="mb-3">Daha fazla isim ve fikir için</p>
+                <a href="https://kediisimlerimerkezi.tr" target="_blank" rel="noopener" class="inline-block rounded-md bg-[color:var(--brand)] px-5 py-3 text-white font-medium hover:bg-[color:var(--brand-dark)] transition-colors">
+                    Kedi İsimlerini Keşfedin <i class="fas fa-external-link-alt ml-2"></i>
+                </a>
+            </div>
+
+            <!-- İstediğiniz ek link buraya eklendi -->
+            <div class="mt-6 p-6 rounded-xl bg-white border border-slate-200 text-center shadow-sm">
+                <p class="mb-3">Kediler hakkında daha fazla bilgi için</p>
+                <a href="https://kediedi88.github.io/kedi99/" target="_blank" rel="noopener" class="inline-block rounded-md bg-[color:var(--brand)] px-5 py-3 text-white font-medium hover:bg-[color:var(--brand-dark)] transition-colors">
+                    Kedileri Keşfet <i class="fas fa-paw ml-2"></i>
+                </a>
+            </div>
+        </article>
+    </main>
+
+    <footer class="bg-white border-t border-slate-200 mt-16">
+        <div class="mx-auto max-w-6xl px-6 py-8 flex flex-col md:flex-row items-center justify-between gap-4">
+            <div class="text-sm text-slate-600">© <span id="yil"></span> Kedi İsimleri Merkezi</div>
+            <div class="flex gap-4">
+                <a href="#" class="text-sm text-slate-500 hover:text-[color:var(--brand)] transition-colors">Gizlilik</a>
+                <a href="#" class="text-sm text-slate-500 hover:text-[color:var(--brand)] transition-colors">İletişim</a>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Yıl bilgisi
+        document.getElementById('yil').textContent = new Date().getFullYear();
+
+        // Progress bar
+        window.onscroll = function() {
+            var winScroll = document.body.scrollTop || document.documentElement.scrollTop;
+            var height = document.documentElement.scrollHeight - document.documentElement.clientHeight;
+            var scrolled = (winScroll / height) * 100;
+            document.getElementById("progressBar").style.width = scrolled + "%";
+            
+            // Back to top butonu
+            var backToTop = document.getElementById("backToTop");
+            if (document.body.scrollTop > 200 || document.documentElement.scrollTop > 200) {
+                backToTop.classList.add("visible");
+            } else {
+                backToTop.classList.remove("visible");
+            }
+        };
+
+        // Back to top butonu
+        document.getElementById("backToTop").addEventListener("click", function() {
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+        });
+
+        // Yumuşak kaydırma
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                
+                const targetId = this.getAttribute('href');
+                if (targetId === '#') return;
+                
+                const targetElement = document.querySelector(targetId);
+                if (targetElement) {
+                    targetElement.scrollIntoView({
+                        behavior: 'smooth'
+                    });
+                }
+            });
+        });
+    </script>
+</body>
+</html>
